@@ -35,9 +35,10 @@ My research develops **uncertainty-aware, physically consistent machine learning
 | **Published** | **Tema, W. M.** et al. (2026). *A machine learning model for early season wildfire risk in Ghana's Guinea savannah assessing discrimination, operational prevalence, spatial transferability, and CMIP6 climate scenarios.* **Scientific Reports** | [DOI ↗](https://doi.org/10.1038/s41598-026-73176-5) |
 | **Published** | **Tema, W. M.** et al. (2026). *Assessment of carbon footprint in higher education: a case study of Addis Ababa Science and Technology University.* **J. Nature-Based Solutions & Innovations**, 2(1) | [DOI ↗](https://doi.org/10.65555/qkftyb78) |
 | **Published** | Musah, M. … & **Tema, W. M.** (2026). *Disaggregating cooking transitions: urban and rural energy demand and emissions pathways in Ghana.* **Cambridge University Press** | Co-author |
+| **Accepted** | **Tema, W. M.**, Mahdi, A., Osman, M., & Balla, A. (2026). *Directional Assessment of Future Extreme Rainfall and Drought Hazards in Wadi Mekerra Basin (Western Algeria) Using an Empirical Model and Bias-Corrected CMIP6 Projections.* **Hydrology and Water Resources** | Accepted Dec 2026 |
 | **Preprint** | **Tema, W. M.** (2026). *Spatial Upscaling and Mechanistic TreeSHAP Attribution of Process-Based Maize and Sorghum Climate Risk Across the Omo–Gibe Basin, Ethiopia.* **EarthArXiv** | [DOI ↗](https://doi.org/10.31223/X5NJ97) |
 
-*+ 6 additional manuscripts currently under peer review in Hydrology and Water Resources, Scientific Reports, Acta Geophysica, Transactions in GIS, Artificial Intelligence in Geosciences, and Journal on Belt and Road.*
+*+ 6 additional manuscripts currently under peer review (incl. SWAT+ reservoir sedimentation in the Omo–Gibe hydropower cascade in Hydrology and Water Resources, Scientific Reports, Acta Geophysica, Transactions in GIS, Artificial Intelligence in Geosciences, and Journal on Belt and Road).*
 
 ---
 
